@@ -1,0 +1,21 @@
+{
+  "name": "Sistema de Trabajo CIARA Trujillo",
+  "short_name": "CIARA",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#F5F7FA",
+  "theme_color": "#1B5E20",
+  "description": "Sistema interno con módulos y chat para Fundación CIARA Trujillo.",
+  "icons": [
+    {
+      "src": "https://www.ciara.gob.ve/wp-content/uploads/2020/07/cropped-LOGO_CIARA-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://www.ciara.gob.ve/wp-content/uploads/2020/07/cropped-LOGO_CIARA-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
